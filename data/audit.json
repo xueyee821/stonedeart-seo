@@ -1,52 +1,80 @@
 {
-  "updated_at": "2026-11-30 09:20",
+  "updated_at": "2026-12-07 09:19",
   "gsc": {
-    "total_clicks": 203,
-    "total_impressions": 18151,
-    "avg_ctr": 1.12,
-    "avg_position": 12.6,
+    "total_clicks": 216,
+    "total_impressions": 21747,
+    "avg_ctr": 0.99,
+    "avg_position": 14.4,
     "top_keywords": [
       {
         "query": "stone de art",
-        "clicks": 70,
-        "impressions": 272,
-        "ctr": 25.74,
-        "position": 3.2
+        "clicks": 64,
+        "impressions": 277,
+        "ctr": 23.1,
+        "position": 3.8
       },
       {
         "query": "stonedeart",
         "clicks": 22,
-        "impressions": 58,
-        "ctr": 37.93,
-        "position": 1.4
+        "impressions": 69,
+        "ctr": 31.88,
+        "position": 1.6
       },
       {
         "query": "marble floor",
-        "clicks": 15,
-        "impressions": 893,
+        "clicks": 19,
+        "impressions": 1133,
         "ctr": 1.68,
-        "position": 4.1
+        "position": 4.4
       },
       {
         "query": "floor marble tiles",
-        "clicks": 14,
-        "impressions": 24,
-        "ctr": 58.33,
-        "position": 6
+        "clicks": 18,
+        "impressions": 27,
+        "ctr": 66.67,
+        "position": 5.3
+      },
+      {
+        "query": "marble wall",
+        "clicks": 6,
+        "impressions": 108,
+        "ctr": 5.56,
+        "position": 12.0
       },
       {
         "query": "stone de art marble & granite sdn bhd",
         "clicks": 4,
-        "impressions": 84,
-        "ctr": 4.76,
-        "position": 13.3
+        "impressions": 106,
+        "ctr": 3.77,
+        "position": 16.1
+      },
+      {
+        "query": "stone dart",
+        "clicks": 2,
+        "impressions": 2,
+        "ctr": 100,
+        "position": 1
+      },
+      {
+        "query": "stoneart",
+        "clicks": 2,
+        "impressions": 19,
+        "ctr": 10.53,
+        "position": 39.8
       },
       {
         "query": "art stone",
         "clicks": 1,
         "impressions": 7,
         "ctr": 14.29,
-        "position": 3.1
+        "position": 3.4
+      },
+      {
+        "query": "crafted stone",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 33.33,
+        "position": 9
       },
       {
         "query": "do they have this",
@@ -58,23 +86,23 @@
       {
         "query": "granite",
         "clicks": 1,
-        "impressions": 482,
-        "ctr": 0.21,
-        "position": 9.1
+        "impressions": 535,
+        "ctr": 0.19,
+        "position": 11.1
       },
       {
         "query": "granite table top",
         "clicks": 1,
-        "impressions": 231,
-        "ctr": 0.43,
-        "position": 16.8
+        "impressions": 238,
+        "ctr": 0.42,
+        "position": 16.0
       },
       {
         "query": "granite table top kitchen",
         "clicks": 1,
-        "impressions": 40,
-        "ctr": 2.5,
-        "position": 2.9
+        "impressions": 44,
+        "ctr": 2.27,
+        "position": 3.5
       },
       {
         "query": "italy stone",
@@ -84,70 +112,42 @@
         "position": 2
       },
       {
-        "query": "luxury marble dining table",
-        "clicks": 1,
-        "impressions": 3,
-        "ctr": 33.33,
-        "position": 8.7
-      },
-      {
         "query": "marble",
         "clicks": 1,
-        "impressions": 624,
-        "ctr": 0.16,
-        "position": 10.7
+        "impressions": 740,
+        "ctr": 0.14,
+        "position": 10.4
       },
       {
         "query": "marble dining table",
         "clicks": 1,
-        "impressions": 134,
-        "ctr": 0.75,
-        "position": 10.4
+        "impressions": 144,
+        "ctr": 0.69,
+        "position": 12.4
       },
       {
         "query": "marble dining table malaysia",
         "clicks": 1,
-        "impressions": 184,
-        "ctr": 0.54,
-        "position": 7.3
+        "impressions": 202,
+        "ctr": 0.5,
+        "position": 8.4
       },
       {
         "query": "marble flooring malaysia",
         "clicks": 1,
-        "impressions": 47,
-        "ctr": 2.13,
-        "position": 5.7
+        "impressions": 53,
+        "ctr": 1.89,
+        "position": 5.5
       },
       {
         "query": "marble granite malaysia",
         "clicks": 1,
-        "impressions": 23,
-        "ctr": 4.35,
-        "position": 19.5
-      },
-      {
-        "query": "marble malaysia",
-        "clicks": 1,
-        "impressions": 92,
-        "ctr": 1.09,
-        "position": 7.8
-      },
-      {
-        "query": "marble slab design",
-        "clicks": 1,
-        "impressions": 21,
-        "ctr": 4.76,
-        "position": 5.5
-      },
-      {
-        "query": "marble toilet",
-        "clicks": 1,
-        "impressions": 105,
-        "ctr": 0.95,
-        "position": 4.1
+        "impressions": 37,
+        "ctr": 2.7,
+        "position": 19.1
       }
     ],
-    "period": "2026-11-02 ~ 2026-11-30"
+    "period": "2026-11-09 ~ 2026-12-07"
   },
   "ga4": {
     "total_sessions": 0,
@@ -157,43 +157,43 @@
     "channels": [
       {
         "channel": "Paid Search",
-        "sessions": 1741,
-        "users": 1500
+        "sessions": 1789,
+        "users": 1542
       },
       {
         "channel": "Organic Search",
-        "sessions": 676,
-        "users": 352
+        "sessions": 708,
+        "users": 355
       },
       {
         "channel": "Direct",
-        "sessions": 570,
-        "users": 438
+        "sessions": 544,
+        "users": 441
       },
       {
         "channel": "Organic Social",
-        "sessions": 76,
-        "users": 67
+        "sessions": 92,
+        "users": 81
       },
       {
         "channel": "AI Assistant",
-        "sessions": 28,
-        "users": 28
-      },
-      {
-        "channel": "Referral",
-        "sessions": 20,
-        "users": 14
+        "sessions": 26,
+        "users": 26
       },
       {
         "channel": "Cross-network",
-        "sessions": 18,
-        "users": 18
+        "sessions": 19,
+        "users": 19
+      },
+      {
+        "channel": "Referral",
+        "sessions": 19,
+        "users": 14
       },
       {
         "channel": "Unassigned",
-        "sessions": 18,
-        "users": 15
+        "sessions": 15,
+        "users": 12
       }
     ]
   }
