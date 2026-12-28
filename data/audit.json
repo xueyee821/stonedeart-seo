@@ -1,65 +1,58 @@
 {
-  "updated_at": "2026-12-21 06:44",
+  "updated_at": "2026-12-28 07:39",
   "gsc": {
-    "total_clicks": 207,
-    "total_impressions": 23633,
+    "total_clicks": 191,
+    "total_impressions": 21797,
     "avg_ctr": 0.88,
-    "avg_position": 17.8,
+    "avg_position": 19.9,
     "top_keywords": [
       {
         "query": "stone de art",
-        "clicks": 37,
-        "impressions": 250,
-        "ctr": 14.8,
-        "position": 5.6
-      },
-      {
-        "query": "marble floor",
-        "clicks": 20,
-        "impressions": 1072,
-        "ctr": 1.87,
-        "position": 4.4
-      },
-      {
-        "query": "stonedeart",
-        "clicks": 20,
-        "impressions": 67,
-        "ctr": 29.85,
-        "position": 1.6
+        "clicks": 38,
+        "impressions": 248,
+        "ctr": 15.32,
+        "position": 7.3
       },
       {
         "query": "floor marble tiles",
         "clicks": 18,
         "impressions": 25,
         "ctr": 72.0,
-        "position": 5
+        "position": 5.3
+      },
+      {
+        "query": "marble floor",
+        "clicks": 17,
+        "impressions": 856,
+        "ctr": 1.99,
+        "position": 4.8
+      },
+      {
+        "query": "stonedeart",
+        "clicks": 14,
+        "impressions": 55,
+        "ctr": 25.45,
+        "position": 1.6
       },
       {
         "query": "marble wall",
-        "clicks": 9,
-        "impressions": 104,
-        "ctr": 8.65,
-        "position": 14.2
+        "clicks": 8,
+        "impressions": 102,
+        "ctr": 7.84,
+        "position": 17.2
       },
       {
         "query": "stone de art marble & granite sdn bhd",
         "clicks": 6,
-        "impressions": 156,
-        "ctr": 3.85,
-        "position": 19.2
-      },
-      {
-        "query": "marble malaysia",
-        "clicks": 2,
-        "impressions": 133,
-        "ctr": 1.5,
-        "position": 17.8
+        "impressions": 155,
+        "ctr": 3.87,
+        "position": 18.5
       },
       {
         "query": "marble slab design",
         "clicks": 2,
-        "impressions": 42,
-        "ctr": 4.76,
+        "impressions": 38,
+        "ctr": 5.26,
         "position": 7.7
       },
       {
@@ -72,9 +65,9 @@
       {
         "query": "art stone",
         "clicks": 1,
-        "impressions": 7,
-        "ctr": 14.29,
-        "position": 2.7
+        "impressions": 5,
+        "ctr": 20.0,
+        "position": 2.2
       },
       {
         "query": "blue natural stone slab",
@@ -91,63 +84,70 @@
         "position": 8
       },
       {
-        "query": "granite table top kitchen",
+        "query": "marble malaysia",
         "clicks": 1,
-        "impressions": 57,
-        "ctr": 1.75,
-        "position": 12.8
+        "impressions": 137,
+        "ctr": 0.73,
+        "position": 21.9
       },
       {
         "query": "marble table",
         "clicks": 1,
         "impressions": 68,
         "ctr": 1.47,
-        "position": 16.4
+        "position": 15.0
       },
       {
         "query": "marble table malaysia",
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 9.09,
-        "position": 5.5
+        "impressions": 14,
+        "ctr": 7.14,
+        "position": 4.9
       },
       {
         "query": "marble tiles",
         "clicks": 1,
-        "impressions": 66,
-        "ctr": 1.52,
-        "position": 14.6
+        "impressions": 67,
+        "ctr": 1.49,
+        "position": 20.3
       },
       {
         "query": "natural marble dining table",
         "clicks": 1,
-        "impressions": 14,
-        "ctr": 7.14,
-        "position": 5.9
+        "impressions": 12,
+        "ctr": 8.33,
+        "position": 7.5
+      },
+      {
+        "query": "onyx",
+        "clicks": 1,
+        "impressions": 690,
+        "ctr": 0.14,
+        "position": 6.1
       },
       {
         "query": "onyx stone",
         "clicks": 1,
-        "impressions": 199,
-        "ctr": 0.5,
-        "position": 7
+        "impressions": 167,
+        "ctr": 0.6,
+        "position": 7.2
       },
       {
         "query": "quartzite",
         "clicks": 1,
-        "impressions": 232,
-        "ctr": 0.43,
-        "position": 7.2
+        "impressions": 221,
+        "ctr": 0.45,
+        "position": 8.9
       },
       {
         "query": "sintered stone meaning",
         "clicks": 1,
-        "impressions": 161,
-        "ctr": 0.62,
-        "position": 5.2
+        "impressions": 149,
+        "ctr": 0.67,
+        "position": 5.4
       }
     ],
-    "period": "2026-11-23 ~ 2026-12-21"
+    "period": "2026-11-30 ~ 2026-12-28"
   },
   "ga4": {
     "total_sessions": 0,
@@ -157,43 +157,43 @@
     "channels": [
       {
         "channel": "Paid Search",
-        "sessions": 1830,
+        "sessions": 1845,
         "users": 1585
       },
       {
         "channel": "Organic Search",
-        "sessions": 642,
-        "users": 334
+        "sessions": 575,
+        "users": 291
       },
       {
         "channel": "Direct",
-        "sessions": 533,
-        "users": 436
+        "sessions": 536,
+        "users": 435
       },
       {
         "channel": "Organic Social",
-        "sessions": 77,
-        "users": 67
+        "sessions": 84,
+        "users": 71
       },
       {
         "channel": "AI Assistant",
-        "sessions": 25,
-        "users": 24
-      },
-      {
-        "channel": "Referral",
         "sessions": 19,
-        "users": 14
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 19,
-        "users": 14
+        "users": 17
       },
       {
         "channel": "Cross-network",
-        "sessions": 16,
-        "users": 16
+        "sessions": 18,
+        "users": 18
+      },
+      {
+        "channel": "Referral",
+        "sessions": 13,
+        "users": 10
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 13,
+        "users": 11
       }
     ]
   }
